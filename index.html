@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blogr - A modern, clean, extensible publishing platform. Grow your audience and build your online brand with our intuitive editor, robust content management, and state of the art infrastructure.">
+  
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Blogr | A Modern Publishing Platform</title>
+
+  <!-- Google Fonts: Overpass (300, 600) & Ubuntu (400, 500, 700) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@300;600&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Header & Hero Section -->
+  <header class="header-hero">
+    <div class="container navbar">
+      <!-- Logo -->
+      <a href="#" id="nav-logo-link" aria-label="Blogr Home">
+        <img src="./images/logo.svg" alt="Blogr Logo" id="nav-logo">
+      </a>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button class="nav-toggle" id="nav-mobile-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+        <!-- Hamburger Icon -->
+        <svg class="icon-open" width="32" height="18" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g fill="#FFF" fill-rule="evenodd">
+            <path d="M0 0h32v2H0zM0 8h32v2H0zM0 16h32v2H0z"/>
+          </g>
+        </svg>
+        <!-- Close Icon -->
+        <svg class="icon-close" width="26" height="26" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M23.607.98l1.414 1.413L14.414 13l10.607 10.607-1.414 1.414L13 14.414 2.393 25.021.98 23.607 11.586 13 .98 2.393 2.393.98 13 11.586 23.607.98z" fill="#FFF" fill-rule="evenodd"/>
+        </svg>
+      </button>
+
+      <!-- Navigation Menu Container -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <!-- Product Dropdown -->
+          <li class="nav-item">
+            <button class="nav-link-btn" id="nav-product-btn" aria-expanded="false" aria-controls="nav-product-dropdown">
+              Product
+              <svg class="nav-chevron" xmlns="http://www.w3.org/2000/svg" width="10" height="7" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M1 1l4 4 4-4"/></svg>
+            </button>
+            <ul class="dropdown-menu" id="nav-product-dropdown" aria-label="Product Submenu">
+              <li class="dropdown-item"><a href="#" id="submenu-product-overview">Overview</a></li>
+              <li class="dropdown-item"><a href="#" id="submenu-product-pricing">Pricing</a></li>
+              <li class="dropdown-item"><a href="#" id="submenu-product-marketplace">Marketplace</a></li>
+              <li class="dropdown-item"><a href="#" id="submenu-product-features">Features</a></li>
+              <li class="dropdown-item"><a href="#" id="submenu-product-integrations">Integrations</a></li>
+            </ul>
+          </li>
+
+          <!-- Company Dropdown -->
+          <li class="nav-item">
+            <button class="nav-link-btn" id="nav-company-btn" aria-expanded="false" aria-controls="nav-company-dropdown">
+              Company
+              <svg class="nav-chevron" xmlns="http://www.w3.org/2000/svg" width="10" height="7" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M1 1l4 4 4-4"/></svg>
+            </button>
+            <ul class="dropdown-menu" id="nav-company-dropdown" aria-label="Company Submenu">
+              <li class="dropdown-item"><a href="#" id="submenu-company-about">About</a></li>
+              <li class="dropdown-item"><a href="#" id="submenu-company-team">Team</a></li>
+              <li class="dropdown-item"><a href="#" id="submenu-company-blog">Blog</a></li>
+              <li class="dropdown-item"><a href="#" id="submenu-company-careers">Careers</a></li>
+            </ul>
+          </li>
+
+          <!-- Connect Dropdown -->
+          <li class="nav-item">
+            <button class="nav-link-btn" id="nav-connect-btn" aria-expanded="false" aria-controls="nav-connect-dropdown">
+              Connect
+              <svg class="nav-chevron" xmlns="http://www.w3.org/2000/svg" width="10" height="7" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M1 1l4 4 4-4"/></svg>
+            </button>
+            <ul class="dropdown-menu" id="nav-connect-dropdown" aria-label="Connect Submenu">
+              <li class="dropdown-item"><a href="#" id="submenu-connect-contact">Contact</a></li>
+              <li class="dropdown-item"><a href="#" id="submenu-connect-newsletter">Newsletter</a></li>
+              <li class="dropdown-item"><a href="#" id="submenu-connect-linkedin">LinkedIn</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <!-- Mobile separator line -->
+        <div class="nav-divider"></div>
+
+        <!-- Action Buttons -->
+        <div class="nav-actions">
+          <a href="#" class="login-link" id="nav-login-btn">Login</a>
+          <a href="#" class="btn btn-primary btn-signup" id="nav-signup-btn">Sign Up</a>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Hero Content Area -->
+    <div class="container hero-content">
+      <h1 class="hero-title">A modern publishing platform</h1>
+      <p class="hero-subtitle">Grow your audience and build your online brand</p>
+      <div class="hero-ctas">
+        <a href="#" class="btn btn-primary" id="hero-start-btn">Start for Free</a>
+        <a href="#" class="btn btn-secondary" id="hero-learn-btn">Learn More</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Areas -->
+  <main>
+    
+    <!-- Section 1: Features (Designed for the Future) -->
+    <section class="section-features" aria-labelledby="features-heading">
+      <div class="container">
+        <h2 class="section-features-title" id="features-heading">Designed for the future</h2>
+        
+        <div class="features-container">
+          <!-- Illustration Column -->
+          <div class="features-illustration-col">
+            <picture>
+              <source media="(min-width: 1024px)" srcset="./images/illustration-editor-desktop.svg">
+              <img src="./images/illustration-editor-mobile.svg" alt="Extensible Blogr editor mockup display" width="450" height="400">
+            </picture>
+          </div>
+
+          <!-- Text Column -->
+          <div class="features-text-col">
+            <div class="features-item">
+              <h3>Introducing an extensible editor</h3>
+              <p>
+                Blogr features an exceedingly intuitive interface which lets you focus on one thing: creating content. 
+                The editor supports management of multiple blogs and allows easy manipulation of embeds such as images, 
+                videos, and Markdown. Extensibility with plugins and themes provide easy ways to add functionality or 
+                change the looks of a blog.
+              </p>
+            </div>
+            
+            <div class="features-item">
+              <h3>Robust content management</h3>
+              <p>
+                Flexible content management enables users to easily move through posts. Increase the usability of your blog 
+                by adding customized categories, sections, format, or flow. With this functionality, you’re in full control.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Infrastructure (State of the Art) -->
+    <div class="section-infra-wrapper">
+      <section class="section-infrastructure" aria-labelledby="infra-heading">
+        <div class="container infra-container">
+          <!-- Floating Phone Mockups -->
+          <div class="infra-illustration">
+            <img src="./images/illustration-phones.svg" alt="Twin smartphone displays showing Blogr dashboard" width="380" height="400">
+          </div>
+
+          <!-- Text Content -->
+          <div class="infra-text">
+            <h2 id="infra-heading">State of the Art Infrastructure</h2>
+            <p>
+              With reliability and speed in mind, worldwide data centers provide the backbone for ultra-fast connectivity. 
+              This ensures your site will load instantly, no matter where your readers are, keeping your site competitive.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Section 3: Tooling (Free, Open, Simple / Powerful Tooling) -->
+    <section class="section-tooling" aria-label="Tooling features">
+      <div class="container">
+        <div class="tooling-container">
+          <!-- Illustration Column -->
+          <div class="tooling-illustration-col">
+            <picture>
+              <source media="(min-width: 1024px)" srcset="./images/illustration-laptop-desktop.svg">
+              <img src="./images/illustration-laptop-mobile.svg" alt="Laptop display displaying developer tooling interface" width="450" height="400">
+            </picture>
+          </div>
+
+          <!-- Text Column -->
+          <div class="tooling-text-col">
+            <div class="tooling-item">
+              <h3>Free, open, simple</h3>
+              <p>
+                Blogr is a free and open source application backed by a large community of helpful developers. It supports 
+                features such as code syntax highlighting, RSS feeds, social media integration, third-party commenting tools, 
+                and works seamlessly with Google Analytics. The architecture is clean and is relatively easy to learn.
+              </p>
+            </div>
+
+            <div class="tooling-item">
+              <h3>Powerful tooling</h3>
+              <p>
+                Batteries included. We built a simple and straightforward CLI tool that makes customization and deployment a breeze, but 
+                capable of producing even the most complicated sites.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container footer-container">
+      
+      <!-- Footer Logo -->
+      <div class="footer-logo">
+        <a href="#" aria-label="Blogr Home">
+          <img src="./images/logo.svg" alt="Blogr Logo" width="101" height="40">
+        </a>
+      </div>
+
+      <!-- Navigation Columns -->
+      <div class="footer-nav-col">
+        <h4 class="footer-nav-title">Product</h4>
+        <ul class="footer-nav-list">
+          <li><a href="#" id="footer-product-overview">Overview</a></li>
+          <li><a href="#" id="footer-product-pricing">Pricing</a></li>
+          <li><a href="#" id="footer-product-marketplace">Marketplace</a></li>
+          <li><a href="#" id="footer-product-features">Features</a></li>
+          <li><a href="#" id="footer-product-integrations">Integrations</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-nav-col">
+        <h4 class="footer-nav-title">Company</h4>
+        <ul class="footer-nav-list">
+          <li><a href="#" id="footer-company-about">About</a></li>
+          <li><a href="#" id="footer-company-team">Team</a></li>
+          <li><a href="#" id="footer-company-blog">Blog</a></li>
+          <li><a href="#" id="footer-company-careers">Careers</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-nav-col">
+        <h4 class="footer-nav-title">Connect</h4>
+        <ul class="footer-nav-list">
+          <li><a href="#" id="footer-connect-contact">Contact</a></li>
+          <li><a href="#" id="footer-connect-newsletter">Newsletter</a></li>
+          <li><a href="#" id="footer-connect-linkedin">LinkedIn</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Attribution -->
+    <div class="container">
+      <div class="attribution">
+        Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener">Frontend Mentor</a>. 
+        Coded by <a href="#" target="_blank" rel="noopener">Bolaji Jayeola</a>.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
